@@ -862,11 +862,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--cmd-y-range", type=float, nargs=2, default=(-0.5, 0.5))
     parser.add_argument("--cmd-yaw-range", type=float, nargs=2, default=(-1.0, 1.0))
     parser.add_argument("--wireless-deadzone", type=float, default=0.08)
-    parser.add_argument("--action-clip", type=float, default=1.0)
+    parser.add_argument("--action-clip", type=float, default=100.0)
     parser.add_argument(
         "--max-target-speed",
         type=float,
-        default=4.0,
+        default=100.0,
         help="Maximum per-joint policy target slew rate in rad/s.",
     )
     parser.add_argument("--joint-limit-margin", type=float, default=0.05)
